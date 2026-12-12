@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @agenticfactorylabs/loop@0.5.1. Source: payload/actions/review/confirm-review-subject/confirm-review-subject.sh. Profile digest: 530fe07221a6. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @agenticfactorylabs/loop@0.5.1. Source: payload/actions/review/confirm-review-subject/confirm-review-subject.sh. Profile digest: cf384a406f8b. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # Is this a pull request apply-review may work on, with feedback still to apply?
 #

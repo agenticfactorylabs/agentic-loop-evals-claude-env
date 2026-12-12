@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @agenticfactorylabs/loop@0.5.1. Source: payload/actions/outcome/validate-refine-output/validate-refine-output.sh. Profile digest: 530fe07221a6. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @agenticfactorylabs/loop@0.5.1. Source: payload/actions/outcome/validate-refine-output/validate-refine-output.sh. Profile digest: cf384a406f8b. Update with `software-factory update --force`; consumer edits may be overwritten.
 # Print the deterministic Refine outcome: complete, split, workstream, questions, or invalid.
 
 set -euo pipefail
