@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @agenticfactorylabs/loop@0.5.1. Source: payload/actions/outcome/validate-merge-gate-output/validate-merge-gate-output.sh. Profile digest: 530fe07221a6. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @agenticfactorylabs/loop@0.5.1. Source: payload/actions/outcome/validate-merge-gate-output/validate-merge-gate-output.sh. Profile digest: cf384a406f8b. Update with `software-factory update --force`; consumer edits may be overwritten.
 # Print the deterministic merge-gate outcome: merge, approve, review, remediated, changes, or
 # invalid.
 #
