@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @agenticfactorylabs/loop@0.5.1. Source: payload/actions/router/check-budget/check-budget.sh. Profile digest: cf384a406f8b. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/router/check-budget/check-budget.sh. Profile digest: f4832b86748e. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # Whether a route's weekly budget is spent (feature 015 FR-011), read before the route starts.
 #
