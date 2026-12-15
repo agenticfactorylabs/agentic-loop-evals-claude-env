@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @agenticfactorylabs/loop@0.5.1. Source: payload/actions/forge/reserve-issue/reserve-issue.sh. Profile digest: cf384a406f8b. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/forge/reserve-issue/reserve-issue.sh. Profile digest: f4832b86748e. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # Reserve an issue for the bot before an agent starts (deep review R5): the working label, any
 # route label, and the human-needed label off, in that order. Labels describe state, not locking
