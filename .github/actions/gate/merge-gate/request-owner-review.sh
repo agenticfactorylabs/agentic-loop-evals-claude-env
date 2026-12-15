@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @agenticfactorylabs/loop@0.5.1. Source: payload/actions/gate/merge-gate/request-owner-review.sh. Profile digest: cf384a406f8b. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/gate/merge-gate/request-owner-review.sh. Profile digest: f4832b86748e. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # Asks the owners of a pull request's owner paths to review it (feature 009 FR-004). The pull
 # request is already handed to a person by the review label; this names which people. A request
