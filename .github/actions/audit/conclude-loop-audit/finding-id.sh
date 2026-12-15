@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @agenticfactorylabs/loop@0.5.1. Source: payload/actions/audit/conclude-loop-audit/finding-id.sh. Profile digest: cf384a406f8b. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/audit/conclude-loop-audit/finding-id.sh. Profile digest: f4832b86748e. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # Which fingerprint a loop-health finding names (feature 015 FR-023). gh-aw removes every HTML
 # comment from what an agent writes, in its prompt and in the issue it files (`removeXmlComments`,
