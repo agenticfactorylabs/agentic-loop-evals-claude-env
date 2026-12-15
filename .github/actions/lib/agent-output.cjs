@@ -1,4 +1,4 @@
-// Managed by @agenticfactorylabs/loop@0.5.1. Source: payload/actions/lib/agent-output.cjs. Profile digest: cf384a406f8b. Update with `software-factory update --force`; consumer edits may be overwritten.
+// Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/lib/agent-output.cjs. Profile digest: f4832b86748e. Update with `software-factory update --force`; consumer edits may be overwritten.
 const fs = require('node:fs');
 
 // Every apply-agent-* action reads the same artifact the same way: a missing file means the
